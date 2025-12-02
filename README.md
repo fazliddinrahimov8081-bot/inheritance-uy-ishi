@@ -1,0 +1,1 @@
+# inheritance-uy-ishi
